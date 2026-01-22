@@ -10,8 +10,8 @@ using QuanLyBanHang.Data;
 
 namespace QuanLyBanHang.Migrations
 {
-    [DbContext(typeof(QLBHDbContenxt))]
-    partial class QLBHDbContenxtModelSnapshot : ModelSnapshot
+    [DbContext(typeof(QLBHDbContext))]
+    partial class QLBHDbContextModelSnapshot : ModelSnapshot
     {
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
